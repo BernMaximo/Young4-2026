@@ -5,6 +5,11 @@ const connectDB = require("./config/config");
 // const Cliente = require("./models/Cliente");
 const app = express();
 
+// Configuração do CORS
+// Lembra de fazer o npm install cors
+const cors = require('cors');
+app.use(cors());
+
 // Middleware
 // O Express recebe JSON e dados de formulários para permitir a criação de clientes e autenticação via payloads de API.
 app.use(express.json());
